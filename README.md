@@ -1,15 +1,12 @@
-# Java DSA Practice
+☕ Java Programming Practice
+Welcome to my Java Programming Repository!
 
-## About
-I am learning Java and DSA.
+📌 About
+This repository contains my Java programming practice, coding exercises, and problem-solving programs.
 
-## Topics
-- Java Basics
-- Loops
-- Arrays
-- Strings
-- Searching
-- Sorting
+🎯 Goal
+To improve my Java programming skills, logical thinking, and problem-solving abilities through regular practice.
 
-## Goal
-To improve my coding and problem-solving skills.
+🚀 Learning Journey
+I will continuously upload Java programs and coding challenges as I learn and practice.
+Keep Learning | Keep Coding! 💻
